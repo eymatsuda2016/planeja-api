@@ -48,5 +48,10 @@ public class CartaoController {
         var pageRequest = PageRequest.of(page, size);
         return service.listar(pageRequest);
     }
+    @PatchMapping("{id}/status")
+    public ResponseEntity<Void> mudarStatus(@PathVariable UUID id) {
+        service.mudarStatus(id);
+        return ResponseEntity.noContent().build();
+    }
 }
 

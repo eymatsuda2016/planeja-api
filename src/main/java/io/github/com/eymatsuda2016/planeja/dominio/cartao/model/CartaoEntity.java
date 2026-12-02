@@ -28,6 +28,9 @@ public class CartaoEntity {
     @Column(name = "data_cadastro")
     private LocalDate dataCadastro;
 
+    @Column(name = "ativo")
+    private Boolean ativo = true;
+
     @PrePersist
     public void prepersist(){
         setDataCadastro(LocalDate.now());
