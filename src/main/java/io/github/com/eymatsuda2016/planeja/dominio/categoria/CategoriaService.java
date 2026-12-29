@@ -4,7 +4,9 @@ import io.github.com.eymatsuda2016.planeja.common.exceptions.RegistroNaoEncontra
 import io.github.com.eymatsuda2016.planeja.common.exceptions.ValidationException;
 import io.github.com.eymatsuda2016.planeja.common.validation.ValidationResult;
 import io.github.com.eymatsuda2016.planeja.dominio.categoria.dto.CategoriaDetalhes;
+import io.github.com.eymatsuda2016.planeja.dominio.categoria.dto.CategoriaEntity;
 import io.github.com.eymatsuda2016.planeja.dominio.categoria.dto.CategoriaForm;
+import io.github.com.eymatsuda2016.planeja.dominio.categoria.mapper.CategoriaMapper;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
